@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objednávky palačinek 🥞</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/supabase.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🥞 Objednej si palačinku!</h1>
+    <p>Vyber příchuť, počet a nech si ji doručit!</p>
+  </header>
+
+  <main class="container">
+    <form id="orderForm">
+      <input type="text" id="name" placeholder="Tvoje jméno" required>
+      <input type="text" id="flavor" placeholder="Příchuť palačinky (např. čokoláda, jahoda)" required>
+      <input type="number" id="quantity" placeholder="Počet" required min="1">
+      <input type="tel" id="phone" placeholder="Telefonní číslo (+420…)" required>
+      <button type="submit">Odeslat objednávku 🥞</button>
+    </form>
+
+    <section class="orders-section">
+      <h2>Seznam objednávek</h2>
+      <div id="ordersList" class="orders-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌟 Děkujeme, že objednáváš u nás!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
